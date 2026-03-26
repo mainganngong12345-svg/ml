@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thành viên - Minh Long & Xuân Mai</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 0;
+            /* Gradient từ Xanh dương đậm sang Cyan sáng */
+            background: linear-gradient(135deg, #1e3c72, #2a5298, #00d2ff);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite; /* Hiệu ứng nền chuyển động nhẹ */
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #ffffff;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            /* Hiệu ứng Glassmorphism (Kính mờ) */
+            background: rgba(255, 255, 255, 0.15);
+            padding: 35px;
+            border-radius: 30px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+            /* Đổ bóng chữ tạo độ nổi */
+            text-shadow: 0 5px 15px rgba(0, 210, 255, 0.6);
+        }
+
+        .member-card {
+            background: rgba(255, 255, 255, 0.1);
+            margin-bottom: 20px;
+            padding: 15px 20px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .member-card:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.3);
+        }
+
+        .avatar-frame {
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            /* Viền màu Cyan sáng rực rỡ */
+            border: 3px solid #00f2fe; 
+            overflow: hidden;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.5);
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info {
+            text-align: left;
+        }
+
+        .label {
+            font-weight: 700;
+            /* Màu xanh Cyan neon */
+            color: #00f2fe;
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .name {
+            font-size: 19px;
+            font-weight: bold;
+            display: block;
+            margin: 2px 0;
+            color: #ffffff;
+        }
+
+        .class-info {
+            font-size: 13px;
+            opacity: 0.8;
+            margin: 0;
+            color: #e0f7fa;
+        }
+
+        .btn-back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            /* Nút màu Cyan rực rỡ */
+            background: linear-gradient(to right, #00d2ff, #3a7bd5);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4);
+        }
+
+        .btn-back:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 210, 255, 0.6);
+            filter: brightness(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Về chúng tôi</h1>
+
+        <!-- Thẻ Xuân Mai -->
+        <div class="member-card">
+            <div class="avatar-frame">
+                <img src="https://sf-static.upanhlaylink.com/img/image_20260206c9143482f6439468d8e6b63f7f351b6b.jpg" alt="Xuân Mai">
+            </div>
+            <div class="info">
+                <span class="label">Nhóm trưởng</span>
+                <span class="name">Nguyễn Xuân Mai</span>
+                <p class="class-info">Lớp 12A1 - THPT NBK</p>
+            </div>
+        </div>
+
+        <!-- Thẻ Minh Long -->
+        <div class="member-card">
+            <div class="avatar-frame">
+                <img src="https://sf-static.upanhlaylink.com/img/image_20260206c9143482f6439468d8e6b63f7f351b6b.jpg" alt="Minh Long">
+            </div>
+            <div class="info">
+                <span class="label">Thành viên</span>
+                <span class="name">Nguyễn Minh Long</span>
+                <p class="class-info">Lớp 12A1 - THPT NBK</p>
+            </div>
+        </div>
+
+        <a href="javascript:history.back()" class="btn-back">⬅ Quay lại trang chủ</a>
+    </div>
+
+</body>
+</html>
